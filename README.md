@@ -2,7 +2,7 @@ EA1---Sistema-de-educacao-em-django.
 Sistema web desenvolvido em Python e Django para cadastro e gerenciamento de alunos e cursos (relacionamento muitos-para-muitos), com painel no Django Admin e páginas HTML para listagem dos registros.
 Sistema de Gestão Educacional (Django)
 
-Aplicação web desenvolvida em **Python** e **Django** para o gerenciamento acadêmico de **Alunos** e **Cursos**, permitindo que um aluno esteja matriculado em múltiplos cursos simultaneamente (relacionamento *Many-to-Many*), com administração pelo **Django Admin** e exibição dos dados em páginas web.
+Aplicação web desenvolvida em **Python** e **Django** para o gerenciamento acadêmico de (Alunos) e (Cursos), permitindo que um aluno esteja matriculado em múltiplos cursos simultaneamente (relacionamento *Many-to-Many*), com administração pelo **Django Admin** e exibição dos dados em páginas web.
 
 # Funcionalidades
 
