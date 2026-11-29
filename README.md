@@ -64,4 +64,4 @@ sistema-educacao-django/
 
 ## Autor
 
-Desenvolvido por **José Erick Bento Costa** — Análise e Desenvolvimento de Sistemas (CESMAC).
+feito por **José Erick Bento Costa** 
