@@ -1,4 +1,4 @@
-EA1---Sistema-de-educacao-em-django.
+EA1e2---Sistema-de-educacao-em-django.
 
 Sistema web desenvolvido em Python e Django para cadastro e gerenciamento de alunos e cursos (relacionamento muitos-para-muitos), com painel no Django Admin e páginas HTML para listagem dos registros.
 Sistema de Gestão Educacional (Django)
@@ -7,13 +7,27 @@ Aplicação web desenvolvida em **Python** e **Django** para o gerenciamento aca
 
 # Funcionalidades
 
-- **Cadastro de Cursos (`Curso`)**: armazenamento de título e descrição detalhada de cada curso.
-- **Cadastro de Alunos (`Aluno`)**: armazenamento de nome, sobrenome, e-mail único e vínculo com múltiplos cursos.
-- **Painel Administrativo (`Django Admin`)**: gerenciamento completo de alunos e cursos com busca, filtros laterais e seletor horizontal de matrículas.
-- **Páginas Web**:
-  - `/` — Painel inicial com resumo quantitativo de alunos e cursos cadastrados.
-  - `/alunos/` — Tabela com todos os alunos cadastrados e os cursos em que estão matriculados.
-  - `/cursos/` — Catálogo de cursos com descrição e total de alunos matriculados.
+Cadastro de Cursos (Curso): registro de título e descrição.
+
+Cadastro de Alunos (Aluno): registro de nome, sobrenome, e-mail único e matrícula em múltiplos cursos.
+
+Cadastro de Produtos (Produto): registro de nome, descrição, preço e validade.
+
+Template Base (base.html): estrutura comum das páginas com o bloco {% block content %}{% endblock %}.
+
+Formulário e View de Produto: ProdutoForm em forms.py (ModelForm) e view produto_new(request) em views.py para validar e salvar novos produtos no banco de dados.
+
+Rotas disponíveis:
+
+/ — Visão geral com totais cadastrados.
+
+/alunos/ — Listagem de alunos e seus cursos matriculados.
+
+/cursos/ — Listagem de cursos e quantidade de alunos.
+
+/produtos/ — Listagem de produtos cadastrados.
+
+/produtos/novo/ — Formulário web para cadastrar um novo produto.
 
 ## Tecnologias Utilizadas
 
@@ -25,14 +39,13 @@ Aplicação web desenvolvida em **Python** e **Django** para o gerenciamento aca
 ## Estrutura do Projeto
 
 ```text
-sistema-educacao-django/
-├── escola/                 # Configurações centrais do projeto Django
+├── escola/
 │   ├── __init__.py
 │   ├── asgi.py
 │   ├── settings.py
 │   ├── urls.py
 │   └── wsgi.py
-├── gestao/                 # Aplicação responsável pelos modelos, views e templates
+├── gestao/
 │   ├── migrations/
 │   │   ├── __init__.py
 │   │   └── 0001_initial.py
@@ -41,10 +54,13 @@ sistema-educacao-django/
 │   │       ├── base.html
 │   │       ├── index.html
 │   │       ├── lista_alunos.html
-│   │       └── lista_cursos.html
+│   │       ├── lista_cursos.html
+│   │       ├── produto_edit.html
+│   │       └── produto_list.html
 │   ├── __init__.py
 │   ├── admin.py
 │   ├── apps.py
+│   ├── forms.py
 │   ├── models.py
 │   ├── urls.py
 │   └── views.py
@@ -52,15 +68,22 @@ sistema-educacao-django/
 ├── manage.py
 ├── requirements.txt
 └── README.md
-```
+
 
 
 
 7. **rotas no navegador:**
-   - **Início:** `http://127.0.0.1:8000/`
-   - **Django Admin:** `http://127.0.0.1:8000/admin/`
-   - **Lista de Alunos:** `http://127.0.0.1:8000/alunos/`
-   - **Lista de Cursos:** `http://127.0.0.1:8000/cursos/`
+Página inicial: http://127.0.0.1:8000/
+
+Cadastro de produto sem Admin: http://127.0.0.1:8000/produtos/novo/
+
+Listagem de produtos: http://127.0.0.1:8000/produtos/
+
+Listagem de alunos: http://127.0.0.1:8000/alunos/
+
+Listagem de cursos: http://127.0.0.1:8000/cursos/
+
+Painel administrativo: http://127.0.0.1:8000/admin/
 
 ## Autor
 
